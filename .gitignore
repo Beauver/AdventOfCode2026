@@ -1,0 +1,20 @@
+# IntelliJ IDEA (ignores .idea folders inside day1/, day2/, etc.)
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Gradle build outputs & caches (keep gradle/wrapper/ files!)
+.gradle/
+build/
+
+# Java compiled files
+*.class
+*.log
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# OS generated files
+.DS_Store
+Thumbs.db
